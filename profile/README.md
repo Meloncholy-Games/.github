@@ -1,5 +1,21 @@
-## Hi There 👋
+<div align="center">
 
-We are [Meloncholy Games](https://meloncholy.games), a small group of developers working to bring you games such as [Project-Cantaloupe](https://meloncholy.games/Project-Cantaloupe).
+<a href="https://meloncholy.games">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Meloncholy-Games/.github/main/profile/images/logo-dark.svg" />
+        <img src="https://raw.githubusercontent.com/Meloncholy-Games/.github/main/profile/images/logo-light.svg" alt="Meloncholy Games" width="400" />
+    </picture>
+</a>
 
-To find our documentation, request access to [our Notion](https://www.notion.so/maxrosoff/Untitled-Video-Game-bd466188f9ba462d8e71189f0bfba9d3?pvs=4).
+<br />
+<br />
+
+<a href="https://meloncholy.games/tiller">
+    <img src="https://raw.githubusercontent.com/Meloncholy-Games/.github/main/profile/images/tiller.webp" alt="Three firefighters in front of their truck at sunrise" width="220" />
+</a>
+
+<br />
+
+We're making **[Tiller](https://meloncholy.games/tiller)**.
+
+</div>
